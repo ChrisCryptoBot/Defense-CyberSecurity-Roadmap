@@ -1,0 +1,1914 @@
+﻿🛡️ Defense Cybersecurity Career Roadmap
+Phase 0 – IT Fundamentals & Readiness Assessment (Hour-Based Modules)
+Goal → Build technical literacy, networking confidence, and command-line familiarity to ensure smooth progression into Phase 1.
+Budget → ≈ $0 – $150 (100 % free resources + optional CompTIA ITF+ exam $134)
+Time → ≈ 45 – 60 hours realistic (10–15 hours per week for 4–6 weeks)
+________________
+
+
+⚙️ Pre-Phase Checklist
+Before starting:
+* Minimum hardware → 8 GB RAM · 256 GB SSD · i5 CPU (or use cloud labs)
+
+* Install WSL 2 (Ubuntu) or a Linux VM
+
+Create folder structure:
+
+/phase-0/
+   ├── modules/
+   ├── assets/
+   └── lab-notes.md
+   *    * Password manager + 2FA enabled on GitHub and primary email
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+________________
+
+
+🧩 Module 1 – System Setup & Environment (6 hrs)
+Objective → Establish a functional, secure, and organized lab environment.
+Subtask
+	Est. Time
+	Deliverable
+	Install VLC Media Player & Verify
+	0.25 hr
+	VLC_Installed.png
+	Run Windows Updates or apt upgrade
+	0.25 hr
+	System_UpToDate.png
+	Install Firefox/Chrome & Test Search Operators
+	0.5 hr
+	Browser_AdvancedSearch.png
+	Identify Hardware Specs (Task Manager / System Info)
+	0.5 hr
+	TaskManager_Performance.png
+	Document System Specs → system-specs.txt
+	0.5 hr
+	SystemSpecs_Notepad.png
+	Configure Linux (WSL or VM) & Run basic commands (ls, pwd, cd, nano)
+	4 hrs
+	Linux_CLI_Basics.png
+	Learning Check → Confirm you can navigate both Windows and Linux without GUI assistance.
+________________
+
+
+🌐 Module 2 – Networking Foundations (12 hrs)
+Objective → Understand IP addressing, DNS, routers, and basic troubleshooting.
+Subtask
+	Est. Time
+	Deliverable
+	Study IP addressing & subnet notation
+	2 hrs
+	Notes in lab-notes.md
+	Map your home network (identify router, clients, IPs)
+	1 hr
+	Router_AdminPanel.png
+	Practice commands → ipconfig /all, nslookup google.com
+	1.5 hrs
+	CMD_ipconfig.png, CMD_nslookup.png
+	Connectivity tests → ping, tracert, route print
+	1 hr
+	CMD_ping_tracert.png
+	OSI Model diagram (draw or digital)
+	1.5 hrs
+	OSI_Model_Diagram.png
+	Subnetting lab (5 CIDR ranges /24–/28)
+	2 hrs
+	Subnet_Practice.png
+	DNS review & record types (A, CNAME, PTR)
+	2 hrs
+	Notes in lab-notes.md
+	Wireshark preview → filter HTTP packets
+	1 hr
+	Wireshark_HTTP_Filter.png
+	Prerequisites → None beyond Module 1
+Outcome → Be able to map a small network and interpret basic traffic flows.
+________________
+
+
+💻 Module 3 – Command Line Mastery (10 hrs)
+Objective → Develop hands-on skill with Windows CMD and Linux terminal.
+Subtask
+	Est. Time
+	Deliverable
+	File Navigation (dir, ls, cd, mkdir)
+	1 hr
+	CMD_FileNav.png
+	File Operations (type, cat, echo >)
+	1 hr
+	CMD_FileOps.png
+	System Information (systeminfo / uname -a)
+	0.5 hr
+	CMD_SystemInfo.png
+	Network Commands (netstat, ipconfig, ss -tunlp)
+	1.5 hrs
+	CMD_NetworkView.png
+	Build CLI Cheat Sheet (CLI_CheatSheet.txt)
+	1 hr
+	CLI_CheatSheet.png
+	Linux practice → grep, chmod, sudo apt update
+	3 hrs
+	Linux_NetworkView.png
+	CLI Scavenger Hunt challenge
+	2 hrs
+	CLI_Scavenger.png
+	Checkpoint → If you can find files, read logs, and view network sessions from CLI alone, you’re ready for Phase 1 labs.
+________________
+
+
+🔧 Module 4 – GitHub & Documentation (8 hrs)
+Objective → Create a version-controlled portfolio and develop technical writing habits.
+Subtask
+	Est. Time
+	Deliverable
+	Create GitHub account + enable 2FA
+	0.25 hr
+	GitHub_Profile.png
+	Install Git or GitHub Desktop
+	0.5 hr
+	Git_Installed.png
+	Create repo cybersecurity-journey + README
+	1 hr
+	GitHub_FirstRepo.png
+	Markdown practice (headers, lists, code blocks)
+	1.5 hrs
+	GitHub_MarkdownPreview.png
+	Commit Week7_Progress.md (summary + screenshots)
+	1.5 hrs
+	GitHub_Week7Commit.png
+	Organize artifacts & naming (M3_1_NetworkView.png)
+	2 hrs
+	Repository tree screenshot
+	Optional → Study Git basics (add, commit, push)
+	1.25 hrs
+	Git_PushExample.png
+	Deliverable → A public GitHub repo containing Phase 0 artifacts and README documentation.
+________________
+
+
+🛰️ Module 5 – Networking Tools & Portfolio Integration (10 hrs)
+Objective → Gain introductory exposure to analysis tools and finalize your portfolio structure.
+Subtask
+	Est. Time
+	Deliverable
+	Wireshark capture exercise (HTTP filter)
+	2 hrs
+	Wireshark_HTTP_Filter.png
+	Nmap baseline scan (-sC -sV)
+	2 hrs
+	Nmap_Baseline.png
+	Record open ports + services → nmap_baseline.txt
+	1 hr
+	Nmap_Baseline.txt
+	Create Common Ports Sheet
+	1 hr
+	Common_Ports.png
+	Home Network Baseline document (ports, devices)
+	2 hrs
+	Home_Network_Baseline.png
+	Review optional ITF+ materials
+	2 hrs
+	ITF_StudyPlan.png
+	________________
+
+
+📘 Phase 0 Deliverables Checklist
+      * System Specs File
+
+      * Home Network Map
+
+      * CLI Cheat Sheet
+
+      * GitHub Repo with Artifacts
+
+      * OSI Diagram
+
+      * Linux CLI Screenshots
+
+      * Nmap Baseline + Wireshark Capture
+
+      * Common Ports Sheet
+
+      * Subnet Practice Notes
+
+      * Optional ITF+ Certificate (PDF)
+
+Portfolio Integration → Store all artifacts in /phase-0/modules/ and update README with
+“Phase 0 Complete – Fundamentals Mastered.”
+________________
+
+
+🧠 Phase 0 Exit Readiness Checklist
+         * Comfortable with Windows and Linux CLI
+
+         * Understand subnetting and DNS records
+
+         * Can map and scan a local network legally
+
+         * Completed Wireshark and Nmap previews
+
+         * Organized GitHub repo with documented artifacts
+
+         * Backups synced to cloud
+
+________________
+
+
+🔗 Supplemental Resources
+            * Professor Messer Network+ Playlist (OSI, TCP/IP, Subnetting, VLANs)
+
+            * TryHackMe Linux Fundamentals & Nmap labs (≈ 2 hrs each)
+
+            * 13Cubed YouTube – Windows Event Logs Basics
+
+            * HTTP Explained Simply (20–30 min visual demo)
+
+            * Wireshark Quick Start Guide (official docs)
+
+________________
+
+
+⏱️ Realistic Time Budget Summary
+Module
+	Focus
+	Est. Hours
+	1
+	System Setup & Environment
+	6
+	2
+	Networking Foundations
+	12
+	3
+	Command Line Mastery
+	10
+	4
+	GitHub & Documentation
+	8
+	5
+	Networking Tools & Portfolio
+	10
+	Total
+	
+
+	≈ 46 hrs (4 – 6 weeks at 10 hrs/week)
+	________________
+
+
+Phase 1 Readiness → ✅
+ If you’ve logged ≈ 45–60 hours, documented every artifact, and can operate confidently in CLI environments, you’re cleared to begin Phase 1 (Security Foundations & Core Infrastructure Build).
+________________
+🛡️ Phase 1 — Security Foundations & Active Directory Integration
+Goal → Build Security+ competency, deploy an Active Directory lab, and gain operational comfort with logging and automation.
+Budget → ≈ $150 – $500 (exam $392 + Boson ExSim $99 + optional practice labs)
+Time → ≈ 12 – 20 weeks realistic (≈ 130 – 180 total hours)
+________________
+
+
+Pre-Phase 2 Readiness Verification
+Technical Skills
+               * Security+ certified (or scheduled within 2 weeks)
+
+               * Active Directory lab functional (Server 2022 DC + Win10 client)
+
+               * Comfortable with Windows Event Viewer navigation
+
+               * Can write basic Python scripts (variables, loops, file I/O)
+
+               * Understands NIST 800-53 controls AC-2, AC-7, AU-12
+
+Lab Environment
+                  * Phase 0 VMs retained and snapshotted
+
+                  * Minimum 8 GB RAM for Server 2022 VM (+ 4 GB for client)
+
+                  * GitHub repo organized with Phase 0 artifacts
+
+If any item is unchecked → spend 1–2 extra weeks reviewing Phase 0 labs.
+________________
+
+
+M1 — Security+ Domains 1 & 2 (Fundamentals & Threat Concepts)
+Estimated Time: ≈ 10 – 15 hrs
+Subtask
+	Task
+	Artifacts / Deliverables
+	1.1
+	CIA Triad · Threat Types · Risk Concepts
+	CIA_Triad_Notes.png
+	1.2
+	Flashcards for Key Terms (Sec+ Domains 1–2)
+	SecurityPlus_Flashcards.png
+	1.3
+	Practice Quiz ≥ 80 % (ExamCompass)
+	ExamCompass_Score.png
+	1.4
+	Mini Labs – Identify threat actors & controls
+	MiniLabs_RiskExamples.png
+	Resource URLs: Professor Messer Sec+ Course Link
+ Commands / Tools: N/A
+⚠️ Learning Gaps: If risk taxonomy is unclear, review CompTIA Network+ objectives first.
+________________
+
+
+M2 — Windows Server & AD Prep
+Estimated Time: ≈ 12 – 18 hrs
+Subtask
+	Task
+	Artifacts
+	2.1
+	Download Windows Server 2022 & Windows 10 ISOs; verify checksums
+	ISO_Checksum.png
+	2.2
+	Create VMs (Server + Client) in VirtualBox/VMware
+	VM_Creation.png
+	2.3
+	Design Lab Network (Static IPs, Subnet Plan)
+	Network_Design.png
+	Commands / Tools: Get-FileHash, ipconfig /all
+ Dependencies: Phase 0 network basics
+Common Issues / Buffer: + 2 hrs for NAT vs Bridged troubleshooting.
+________________
+
+
+M3 — AD DS + DNS Install
+Estimated Time: ≈ 14 – 18 hrs
+Subtask
+	Task
+	Artifacts
+	3.1
+	Promote Server to Domain Controller (AD DS Install)
+	AD_DS_Install.png
+	3.2
+	Configure DNS Forward/Reverse Zones
+	DNS_Config.png
+	3.3
+	Run dcdiag, ipconfig /registerdns, review event logs
+	dcdiag_Output.png
+	Commands / Tools: ServerManager.msc, dnsmgmt.msc
+ ⚠️ Learning Gaps: Review DNS concepts (Forwarders vs Reverse Lookups).
+________________
+
+
+M4 — Join Client & Create Users/OUs
+Estimated Time: ≈ 10 – 12 hrs
+Subtask
+	Task
+	Artifacts
+	4.1
+	Join Windows Client to Domain
+	AD_DomainJoin.png
+	4.2
+	Create 5 Users and 2 OUs (IT, HR)
+	AD_Users_OUs.png
+	4.3
+	Install RSAT / GPMC on Client
+	RSAT_GPMC.png
+	Dependencies: Working Domain Controller
+NIST Control Ref: AC-2 (Account Management)
+________________
+
+
+M5 — GPOs & Hardening
+Estimated Time: ≈ 12 – 15 hrs
+Subtask
+	Task
+	Artifacts
+	5.1
+	Password & Lockout Policies via GPO
+	GPO_PasswordLockout.png
+	5.2
+	Firewall Baseline and Audit Policy
+	Firewall_Baseline.png
+	5.3
+	Enable Auditing (Access, Logon Failures)
+	AuditPolicy_Config.png
+	Commands / Tools: gpresult /r, secpol.msc
+ NIST Ref: AC-7 (Account Lockout) · AU-12 (Audit Generation)
+Learning Gap: If Group Policy scope is unclear, review OU linking mechanics.
+________________
+
+
+M6 — Security+ Domains 3–5 (Architecture, Tools, Ops)
+Estimated Time: ≈ 15 – 20 hrs
+Subtask
+	Task
+	Artifacts
+	6.1
+	Secure Architecture & Network Design Study
+	SecureArch_Notes.png
+	6.2
+	Practice Tools (Nmap, Wireshark, Netstat)
+	Tools_Practice.png
+	6.3
+	Flashcards for Ports/Protocols
+	Ports_Flashcards.png
+	6.4
+	Practice Exam ≥ 85 % (Boson/ExamCompass)
+	PracticeExam_Score.png
+	Dependencies: Phases 0 & 1 Networking concepts
+Learning Gap: Review OSI Layer mapping and port numbers by layer.
+________________
+
+
+M7 — Logging & Windows Event Forwarding (WEF)
+Estimated Time: ≈ 8 – 12 hrs
+Subtask
+	Task
+	Artifacts
+	7.1
+	Enable WEF Subscriptions (Server → Collector)
+	WEF_Subscriptions.png
+	7.2
+	Capture Security Log Samples (Event IDs 4624/4625/4720)
+	EventLogs_Samples.png
+	7.3
+	Upload /logs/wef_config.md to GitHub
+	GitHub_WEF_Config.png
+	Commands / Tools: wecutil, eventvwr.msc
+ Learning Gap: If event IDs are confusing, print a cheat sheet before SIEM phase.
+________________
+
+
+M8 — Python Intro for Ops
+Estimated Time: ≈ 10 – 14 hrs
+Subtask
+	Task
+	Artifacts
+	8.1
+	Set up Python (venv + IDE)
+	Python_EnvSetup.png
+	8.2
+	Write log parser / file ops script
+	Python_LogParser.png
+	8.3
+	Test failed_logons.py with Event ID 4625
+	Python_FailedLogons.png
+	Dependencies: Basic syntax (loops, if/else)
+Learning Gap: If syntax is forgotten, re-run freeCodeCamp Modules 1–3 (~8 hrs).
+________________
+
+
+M9 — Security+ Final Review & Exam
+Estimated Time: ≈ 16 – 20 hrs
+Subtask
+	Task
+	Artifacts
+	9.1
+	Review Boson ExSim weak areas
+	Boson_Review.png
+	9.2
+	Map Outputs to Exam Objectives (Domains 1–5)
+	SecPlus_Objective_Map.png
+	9.3
+	Schedule Security+ Exam (Pearson VUE)
+	PearsonVUE_Scheduled.png
+	9.4
+	Upload cert PDF to GitHub portfolio
+	SecurityPlus_Cert.png
+	Target Score / Exam: ≥ 85 % (Boson) · CompTIA Security+ SY0-701
+Learning Gap: If scores < 80 % twice, pause and revisit Domains 2 & 3 content.
+________________
+
+
+Reality Check — Active Directory Complexity
+Stage
+	Extra Buffer
+	Common Issue
+	AD Install
+	+ 4 – 6 hrs
+	DNS failures or permissions errors
+	Client Join
+	+ 2 hrs
+	Time sync mismatch
+	GPO Testing
+	+ 2 hrs
+	Replication delay
+	WEF
+	+ 3 hrs
+	Firewall ports 5985/5986 closed
+	________________
+
+
+✔ Phase 1 Deliverables
+                     * Security+ Certification (PDF)
+
+                     * Active Directory Hardening Runbook (PDF + GitHub)
+
+                     * Linux & Python Mini-Projects
+
+                     * Updated Résumé + LinkedIn badge
+
+________________
+
+
+⚠️ Learning Gaps / Prerequisite Checks
+Before moving to Phase 2, verify:
+                        * You can navigate Windows + Linux CLI without reference
+
+                        * You understand Event IDs 4624 (login success) and 4625 (failure)
+
+                        * You can write a basic loop in Python
+
+                        * You can create a new user and OU in AD without tutorials
+
+                        * You can map AD controls to NIST AC-2 / AC-7 / AU-12
+
+________________
+
+
+Estimated Phase 1 Summary
+Category
+	Est. Hours
+	Notes
+	Security+ Study & Labs
+	40 – 50
+	Domains 1–5 prep + practice exams
+	AD Deployment & Hardening
+	35 – 45
+	Server 2022 + Client integration
+	Logging & Python Automation
+	25 – 35
+	WEF + Scripting
+	Exam + Docs
+	20 – 25
+	Boson + Certification upload
+	Total Phase 1
+	≈ 130 – 180 hrs
+	± 20 % variance
+	________________
+
+
+Excellent — I’ve got it.
+You want Phase 2 written in the exact same format and design as your new Phase 0 section — structured around hour-based intervals, not Monday-Friday — and aligned with all the columns you’re tracking in the spreadsheet (Phase Week Module Subtask Task Estimated hrs … Learning Gaps).
+Below is the final Phase 2 text, ready to paste straight into your PDF or Markdown repo.
+It mirrors Phase 0’s visual rhythm: headline, objective, budget/time block, per-module breakdowns, reality checks, and deliverables — all compatible with your tracker columns.
+________________
+
+
+🧠 Phase 2 — SIEM Lab + Incident Response + Job Readiness
+Goal → Deploy a functional SOC lab, practice detection engineering, and produce professional-grade IR documentation.
+Budget → ≈ $150 – $400 (software free + optional ISSA/Pluralsight subs)
+Time → ≈ 14 – 18 weeks realistic (≈ 90 – 130 total hours)
+________________
+
+
+Pre-Phase 3 Readiness Verification
+Technical Skills
+                           * SIEM (Wazuh or Splunk Free) installed and accessible
+
+                           * Agents connected from Server 2022 + Win10 client
+
+                           * ≥ 5 working detection rules tested
+
+                           * Basic hunt query competence (Event IDs 4624/4625 etc.)
+
+                           * IR Playbook v1 completed and pushed to GitHub
+
+Lab Environment
+                              * 16 GB RAM minimum for SIEM VM
+
+                              * /siem/ folder structured and documented
+
+                              * Phase 1 artifacts intact for log ingestion
+
+If any item is unchecked → spend 1–2 extra weeks reinforcing Phase 1.
+________________
+
+
+Module 1 – SIEM Selection & Prep
+Objective: Plan and deploy baseline infrastructure. Estimated Time: ≈ 10 – 12 hrs
+Subtask
+	Task
+	Key Artifacts / Outputs
+	1.1
+	Decide between Wazuh and Splunk; document RAM/CPU/storage needs
+	SIEM_Selection.png, siem_plan.md
+	1.2
+	Deploy SIEM server / instance; configure network bridge
+	SIEM_VM_Settings.png
+	1.3
+	Document ports (1514, 514, 5601, 443) and firewall rules
+	SIEM_Firewall_Config.png
+	Commands / Tools: OVA import, Hyper-V manager, ip a, Splunk installer
+Learning Gap: If unfamiliar with bridged vs NAT modes, review VirtualBox network docs first.
+________________
+
+
+Module 2 – Agents & Ingestion
+Objective: Forward logs from AD lab to SIEM. Estimated Time: ≈ 12 – 15 hrs
+Subtask
+	Task
+	Artifacts
+	2.1
+	Install agent on Server 2022 and test connectivity
+	Agent_Server2022.png
+	2.2
+	Install agent on Windows 10 client
+	Agent_Win10.png
+	2.3
+	Deploy Sysmon and verify Event IDs 1, 3, 10
+	Sysmon_Events.png
+	Dependencies: Active Directory VMs running
+Common Issues / Buffer: Firewall or time-sync failures ( + 4 hrs )
+________________
+
+
+Module 3 – Parsing & Detection Rules
+Objective: Develop initial detections and dashboards. Estimated Time: ≈ 15 – 20 hrs
+Subtask
+	Task
+	Artifacts
+	3.1
+	Create base rules (Brute-Force, Admin Creation)
+	Rule_BruteForce.png, Rule_AdminCreate.png
+	3.2
+	Convert Sigma rule to SIEM query and validate hits
+	Rule_Sigma_Test.png
+	3.3
+	Design starter dashboards (Auth Fails, Admin Actions)
+	SIEM_Dashboard.png
+	Commands / Tools: Event IDs 4624, 4625, 4720, 7045
+Learning Gap: Review Microsoft Event documentation before rule creation.
+________________
+
+
+Module 4 – Threat Hunting Labs
+Objective: Use real logs to build queries and document findings. Estimated Time: ≈ 12 – 16 hrs
+Subtask
+	Task
+	Artifacts
+	4.1
+	Write 3 hunt queries (failed logons, PowerShell exec, service installs)
+	Hunt_Query_Screens.png
+	4.2
+	Document Hunt #1 (full cycle analysis)
+	Hunt1_Report.png
+	4.3
+	Document Hunt #2 (false-positive review)
+	Hunt2_Report.png
+	Deliverable / Output: /siem/hunts/ markdown summaries
+Learning Gap: If query syntax feels unclear, review Splunk Search Processing Language or Wazuh filters.
+________________
+
+
+Module 5 – Incident Response Playbooks
+Objective: Draft repeatable response plans per NIST SP 800-61 r2. Estimated Time: ≈ 10 – 12 hrs
+Subtask
+	Task
+	Artifacts
+	5.1
+	Draft Phishing Playbook
+	IR_Playbook_Phishing.png
+	5.2
+	Draft Ransomware Playbook
+	IR_Playbook_Ransomware.png
+	5.3
+	Create Escalation + Contact Roster
+	IR_Contacts_Roster.png
+	GitHub Commit: IR_Playbook_v1.pdf → /ir/
+ Learning Gap: Study sample response workflows before documenting from scratch.
+________________
+
+
+Module 6 – Case Management & Reporting
+Objective: Standardize investigation records and executive summaries. Estimated Time: ≈ 8 – 10 hrs
+Subtask
+	Task
+	Artifacts
+	6.1
+	Create case template (Date, Analyst, TLP, Evidence)
+	Case_Template.png
+	6.2
+	Draft executive summary template
+	Executive_Summary.png
+	Dependencies: Playbook v1 complete
+Learning Gap: If uncertain about TLP colors, review FIRST.org Traffic Light Protocol guide.
+________________
+
+
+Module 7 – Purple Team Basics
+Objective: Run controlled atomic tests and tune detections. Estimated Time: ≈ 10 – 12 hrs
+Subtask
+	Task
+	Artifacts
+	7.1
+	Execute Brute-Force & PowerShell tests; capture logs
+	AtomicTests_Logs.png
+	7.2
+	Tune rules to reduce false positives
+	Rule_Tuning.png
+	Commands / Tools: Atomic Red Team, Invoke-AtomicTest.ps1
+Common Issues / Buffer: Clock drift → re-sync NTP (+ 2 hrs)
+________________
+
+
+Reality Check — Phase 2 Complexity
+Category
+	Estimated Hours
+	Notes
+	SIEM Deployment
+	10–12
+	Installer errors likely first attempt
+	Agent Setup
+	12–15
+	Firewall rules and Sysmon configuration
+	Detection Rules
+	15–20
+	Each rule ≈ 4–6 hrs
+	Hunt Labs
+	12–16
+	Requires query debugging time
+	Playbooks
+	10–12
+	Draft + format + PDF export
+	Reporting & Tuning
+	8–10
+	Documentation + final review
+	Total Phase 2
+	≈ 90–130 hrs
+	Allow ± 20 % variance
+	________________
+
+
+✔ Phase 2 Deliverables
+                                 * Functional Mini-SOC (Splunk or Wazuh)
+
+                                 * Five Custom Detection Rules + Screenshots
+
+                                 * Incident Response Playbook v1 (PDF + GitHub)
+
+                                 * Case & Executive Templates
+
+                                 * Tuned Rules + Purple Team Logs
+
+                                 * LinkedIn update → “Built Home SOC Lab + IR Playbook v1”
+
+________________
+
+
+Learning Gaps / Prerequisite Checks
+If you struggle with any of the following, pause and review before Phase 3:
+                                    * Virtual Networking (BRIDGED vs NAT)
+
+                                    * Windows Event Log Structure (Event IDs 4624–4625)
+
+                                    * Basic Python loops and file I/O
+
+                                    * NIST controls AC-2, AC-7, AU-12
+
+                                    * YAML vs JSON rule formats
+
+________________
+
+
+✅ Ready for Phase 3: You can now analyze, detect, and document threats end-to-end, mirroring a Tier-1 SOC environment.
+________________
+
+
+Phase 3 – Cloud Foundation + Admin Depth (Azure Track)
+Goal → Develop real-world cloud administration skills on Microsoft Azure and Microsoft 365, earn AZ-900 and AZ-104 certifications, and complete your first Infrastructure-as-Code automation project.
+Budget → ≈ $300 – $600 (AZ-900 $99 + AZ-104 $165 + Boson $129 + optional MS-900 $99 + cloud credit $50 – $100)
+Time → ≈ 16 – 18 weeks realistic (≈ 4 months college-load friendly)
+________________
+
+
+Reality Check — Budget & Timeline
+                                       * Add ≈ 2 weeks per cert for restudy or retake.
+
+                                       * Cloud labs beyond free tier ≈ $10 – $20 / month.
+
+                                       * Expect ≈ 10 – 12 hrs per week active study.
+
+                                       * Hardware ≥ 16 GB RAM recommended for local VM practice.
+
+________________
+
+
+Module 1 — Azure Fundamentals (AZ-900 Prep)
+Estimated Time: 10 – 12 hrs
+Objective: Understand core cloud concepts, compute, storage, networking, pricing models.
+Focus
+	Key Tasks
+	Evidence / Deliverables
+	Tools / Links
+	Fundamentals
+	Create Azure subscription, set budget alerts
+	Screenshot AZ900_Objectives.png
+	AZ-900 Exam Page
+	Resource Mgmt
+	Explore Portal, create Resource Groups & Regions
+	AZ900_Modules_Progress.png
+	AZ-900 Learning Path
+	Hands-on
+	Deploy VM + Storage Account
+	Azure_VM_Deployment.png, Azure_Storage_Container.png
+	portal.azure.com
+	Concepts
+	Summarize IaaS vs PaaS vs SaaS
+	AZ900_StudyNotes.png
+	—
+	Validation
+	Take practice assessment (≥ 85 %)
+	AZ900_PracticeScore.png
+	Practice Assessment
+	Reality Check: Budget ≈ 4–5 weeks total; retake if score < 800.
+________________
+
+
+Module 2 — Identity & Access Management (RBAC / Azure AD)
+Estimated Time: 8 – 10 hrs
+Objective: Master Azure AD roles, permissions, and secure access.
+                                          * Create users and groups; assign roles (Owner/Reader/Contributor)
+→ Azure_AD_Groups.png
+
+                                          * Explore Privileged Identity Management (if available)
+→ Azure_PIM_Config.png
+
+                                          * Run PowerShell Get-AzADUser and Get-AzRoleAssignment
+ → PowerShell_RoleAssignment.png
+
+                                          * Map RBAC controls to NIST AC-2 (Account Management)
+→ NIST_AC2_Mapping.png
+
+Reality Check: Plan ≈ 3 hrs troubleshooting role errors; practice permissions logic.
+________________
+
+
+Module 3 — Networking & Security Groups
+Estimated Time: 10 – 12 hrs
+Objective: Create and secure virtual networks inside Azure.
+                                             * Design VNet + 2 subnets (VM + Mgmt)
+→ Azure_VNet_Subnet.png
+
+                                             * Configure NSG rules (allow RDP/HTTPS only)
+→ Azure_NSG_Rules.png
+
+                                             * Research site-to-site VPN basics + Azure Firewall pricing
+→ Azure_VPN_Notes.png
+
+Reality Check: NSG syntax can be confusing for beginners — budget 1–2 extra hrs.
+________________
+
+
+Module 4 — Compute & Storage
+Estimated Time: 10 – 12 hrs
+Objective: Deploy and manage VM instances and storage services.
+                                                * Deploy Windows + Linux VMs in separate subnets
+→ Azure_VM_Deployments.png
+
+                                                * Create Storage Account + Blob Container
+→ Azure_Storage_Container.png
+
+                                                * Take VM snapshot + document procedure → Azure_VM_Snapshot.png
+
+Reality Check: Snapshots can fail due to locked disks — retry after deallocating VM.
+________________
+
+
+Module 5 — Defender for Cloud & Sentinel Intro
+Estimated Time: 8 – 10 hrs
+Objective: Enable security monitoring and connect logs to Sentinel.
+                                                   * Enable Defender for Cloud → DefenderCloud_Enable.png
+
+                                                   * Create Log Analytics Workspace + enable Microsoft Sentinel
+→ Sentinel_Setup.png
+
+                                                   * Connect data sources (AD logs, VMs, network events)
+→ Sentinel_DataConnections.png
+
+Reality Check: Expect 1–2 hrs extra for permissions sync delays.
+________________
+
+
+Module 6 — AZ-104 Study and Governance
+Estimated Time: 12 – 15 hrs
+Objective: Study core services, review governance and monitoring.
+                                                      * Review exam objectives + Boson practice tests (≥ 85 %)
+→ AZ104_PracticeScore.png
+
+                                                      * Map labs to exam domains (Compute, Networking, Storage, Identity)
+→ AZ104_Objective_Mapping.png
+
+                                                      * Document Week summary → Week46_AZ104_Summary.md on GitHub.
+
+Reality Check: Allow 2 extra weeks for PowerShell practice and exam retake if needed.
+________________
+
+
+Module 7 — Infrastructure as Code & Automation
+Estimated Time: 10 – 12 hrs
+Objective: Automate resource deployment with ARM Templates and Terraform.
+                                                         * Read ARM Templates overview → ARM_Overview.png
+
+                                                         * Create main.json for VM + VNet → ARM_Template_VM.png
+
+                                                         * Install Terraform + run terraform apply → Terraform_Apply.png
+
+                                                         * Document automation labs → GitHub_AutomationLabs.png
+
+Reality Check: Terraform variable/state syntax ≈ 2 hrs learning curve.
+________________
+
+
+Module 8 — Microsoft 365 (Optional MS-900) + Cloud Portfolio
+Estimated Time: 8 – 10 hrs
+Objective: Broaden context with M365 and publish Phase 3 artifacts.
+                                                            * Review MS-900 objectives → MS900_CertOverview.png
+
+                                                            * Lab: Create Teams site + Exchange mailbox → M365_Teams_Exchange.png
+
+                                                            * Explore Defender Portal + Compliance Manager → M365_Security_Center.png
+
+                                                            * Review Zero Trust principles → ZeroTrust_Principles.png
+
+                                                            * Update GitHub portfolio Cloud section → GitHub_Portfolio_Update.png
+
+Reality Check: If semester finals overlap, stretch Phase 3 2–3 weeks.
+________________
+
+
+Phase 3 Deliverables
+                                                               * AZ-900 Certification (PDF)
+
+                                                               * AZ-104 Certification (PDF)
+
+                                                               * Terraform or ARM Automation Lab
+
+                                                               * Updated GitHub Cloud Portfolio
+
+                                                               * Résumé Update (“Cloud Administrator Track Certified”)
+
+________________
+
+
+Phase 3 Summary
+Component
+	Approx Hours
+	Focus
+	Azure Fundamentals (AZ-900)
+	12
+	Core concepts + budgeting
+	IAM / RBAC
+	10
+	Identity management + RBAC
+	Networking & Security
+	12
+	VNet + NSG + VPN
+	Compute & Storage
+	12
+	VM deployment + snapshots
+	Defender + Sentinel
+	10
+	Security monitoring
+	AZ-104 Governance
+	15
+	Study + exam practice
+	IaC Automation
+	12
+	ARM + Terraform lab
+	MS-900 Optional + Portfolio
+	10
+	M365 context + final update
+	Total
+	≈ 90 – 110 hours
+	—
+	________________
+
+
+⚠ Learning Gaps / Prerequisite Checks
+                                                                  * Must understand Active Directory and Group Policy (based on Phase 1).
+
+                                                                  * Should already be comfortable with PowerShell and basic Python syntax.
+
+                                                                  * Confirm network basics (VLANs, subnets, DNS) from Phase 0 & 1 before starting.
+
+                                                                  * Allocate 2–3 prep hours reviewing Security+ Domains 3–5 for cloud terminology.
+
+________________
+
+
+Phase 4 – Specialization + DevSecOps + Automation (CySA+ Track)
+Goal → Advance from analyst to engineer level by mastering threat analysis, automation, and cloud-security integration.
+Budget → ≈ $700 – $1,200 (CySA+ $392 + Boson $129 + Docker/AWS labs $100 + practice tools $99 – $200)
+Time → ≈ 12–14 weeks core + optional 4-week automation extension
+________________
+
+
+Reality Check — Timeline & Expectations
+                                                                     * CySA+ adds analytic depth beyond Security+.
+
+                                                                     * Plan ≈ 10–12 hrs/week + one day weekly for automation lab.
+
+                                                                     * Recommended order → CySA+ → Docker → AWS → SOAR automation.
+
+                                                                     * Skip nothing — every sub-skill directly feeds Blue-Team career progression.
+
+________________
+
+
+Module 1 — GitHub Actions CI/CD Pipeline
+Estimated Time: 6 – 8 hrs
+Objective: Implement continuous integration for linting, testing, and code scanning.
+Focus
+	Key Tasks
+	Deliverables / Evidence
+	Tools / Links
+	Basic Pipeline
+	Create .github/workflows/main.yml to run lint + unit tests
+	GitHub_CICD_Pipeline.png
+	GitHub Actions Docs
+	SAST Integration
+	Add CodeQL or Bandit scan job
+	GitHub_CodeQL_Report.png
+	CodeQL / Bandit / Semgrep
+	Reality Check: Expect 2–3 hrs syntax debugging on first YAML runs.
+________________
+
+
+Module 2 — Docker Fundamentals
+Estimated Time: 8 – 10 hrs
+Objective: Understand containerization and image management.
+                                                                        * Build simple Docker image from Dockerfile → Docker_Build.png
+
+                                                                        * Run container exposing port 80 → Docker_Run.png
+
+                                                                        * Push image to GitHub Container Registry → GHCR_Push.png
+
+Reality Check: Allocate ≈ 2 extra hrs for network bridging issues on Windows.
+________________
+
+
+Module 3 — Kubernetes Introduction
+Estimated Time: 10 – 12 hrs
+Objective: Orchestrate containers in a local cluster and expose services.
+                                                                           * Create local cluster via Kind or MiniKube → K8s_Cluster_Status.png
+
+                                                                           * Deploy sample app with kubectl apply -f deployment.yaml → K8s_App_Running.png
+
+                                                                           * Add Ingress/Service → K8s_Ingress.png
+
+Reality Check: First deploy usually fails due to YAML indentation or context errors—budget 2–3 hrs for fixes.
+________________
+
+
+Module 4 — Infrastructure-as-Code (Terraform / Bicep)
+Estimated Time: 8 – 10 hrs
+Objective: Automate cloud deployment of resources using code.
+Focus
+	Key Tasks
+	Deliverables
+	Reference
+	Provision Resources
+	Write Terraform plan for VM + VNet + Storage
+	Terraform_Plan_Output.png
+	Terraform Docs
+	Apply Changes
+	Capture plan/apply output and document
+	Terraform_Apply.png
+	Bicep Overview
+	Reality Check: State file errors common on first runs — budget 1–2 hrs extra.
+________________
+
+
+Module 5 — Security Automation / SOAR Basics
+Estimated Time: 10 – 12 hrs
+Objective: Automate repetitive security tasks and enrich alerts.
+                                                                              * Write Python script to auto-parse logs or close low-severity alerts → SOAR_Automation_Script.png
+
+                                                                              * Test script via Wazuh API → Wazuh_API_Test.png
+
+                                                                              * Document workflow diagram → GitHub_SOAR_Diagram.png
+
+Reality Check: Automation proofs raise résumé visibility ≈ 25%.
+________________
+
+
+Module 6 — Vulnerability Management
+Estimated Time: 10 – 12 hrs
+Objective: Perform scanning, analysis, and playbook creation.
+Focus
+	Tasks
+	Deliverables
+	Scanning
+	Run open-source scanner (OpenVAS, Nessus Essentials)
+	Vuln_Scan_Report.png
+	Analysis
+	Categorize Top 3 vulnerability classes
+	Vuln_Playbook_Top3.png
+	Reality Check: Expect 4–5 hrs per scanner install/config.
+________________
+
+
+Module 7 — CySA+ Exam Preparation
+Estimated Time: 20 – 25 hrs
+Objective: Consolidate Blue-Team analytics and take CompTIA CySA+ exam.
+                                                                                 * Study with Professor Messer & ExamCompass practice sets (≥ 85 %) → CySA_PracticeScore.png
+
+                                                                                 * Take Boson ExSim for CySA+ → Boson_CySA_Score.png
+
+                                                                                 * Schedule official exam via Pearson VUE → PearsonVUE_CySA_Confirmation.png
+
+                                                                                 * Upload certificate to GitHub portfolio → GitHub_CySA_Badge.png
+
+Reality Check: CySA+ ≈ 60–80 study hrs total; allow 4–6 weeks.
+________________
+
+
+Phase 4 Deliverables
+                                                                                    * CompTIA CySA+ Certification (PDF)
+
+                                                                                    * Docker & Kubernetes Lab (Project Repo)
+
+                                                                                    * AWS Security Lab (Project Repo)
+
+                                                                                    * SOAR Automation Script (GitHub)
+
+                                                                                    * Updated Portfolio “Automation & Detection” Section
+
+________________
+
+
+Phase 4 Summary
+Component
+	Approx Hours
+	Focus
+	GitHub Actions CI/CD
+	8
+	Basic pipeline & static analysis
+	Docker Fundamentals
+	10
+	Image build/run basics
+	Kubernetes Intro
+	12
+	Local cluster deployment
+	IaC (Terraform/Bicep)
+	10
+	Provision resources as code
+	Security Automation
+	12
+	SOAR scripts + log enrichment
+	Vulnerability Mgmt
+	12
+	Scanning + playbooks
+	CySA+ Exam Prep
+	25
+	Study + cert exam
+	Total
+	≈ 85 – 105 hrs
+	—
+	________________
+
+
+⚠ Learning Gaps / Prerequisite Checks
+                                                                                       * Must have Azure & Linux basics (Phase 3).
+
+                                                                                       * Comfortable with Python loops and file I/O (Phase 1 & 2 reinforced).
+
+                                                                                       * Networking solid (subnets, ports, VLANs).
+
+                                                                                       * Allocate ≈ 5 extra hrs for debugging Terraform, Docker, and K8s config errors.
+
+________________
+
+
+Phase 5 – Portfolio + Clearance Preparation (Capstone Phase)
+Goal → Finalize all prior deliverables into a professional portfolio, demonstrate clearance readiness, and position your profile for federal or contractor roles.
+Budget → ≈ $200 – $350 (domain + LinkedIn Premium + mock-interview tools)
+Time → ≈ 10 – 12 weeks (≈ 2–3 months realistic)
+________________
+
+
+Reality Check — Final Stretch
+                                                                                          * Expect to juggle work, school, and portfolio polish.
+
+                                                                                          * This phase is your capstone — quality proof > speed.
+
+                                                                                          * Recruiters evaluate your GitHub + LinkedIn first.
+
+                                                                                          * Stretch to 12 weeks if needed for refinement.
+
+________________
+
+
+Module 1 — Capstone Project Design
+Estimated Time: 8 – 10 hrs
+Objective: Define and scope a final showcase project linking all prior phases.
+Focus
+	Key Tasks
+	Deliverables / Evidence
+	Tools / Links
+	Project Planning
+	Pick project theme (Blue Team, SOAR, Cloud Defender) + set success criteria
+	Capstone_Scope.png
+	Notion / Trello
+	Risk & Milestones
+	Define timeline, risks, deliverables in capstone_plan.md
+	Capstone_Plan_MD.png
+	—
+	Reality Check: Invest ≈ 2 hrs research + 1 hr for peer feedback before locking scope.
+________________
+
+
+Module 2 — Build & Document
+Estimated Time: 15 – 20 hrs
+Objective: Implement capstone lab and document process for portfolio.
+                                                                                             * Implement lab (AD + SIEM + Cloud integration recommended) → Capstone_Lab_Build.png
+
+                                                                                             * Record steps and screenshots → Capstone_Doc_Steps.png
+
+                                                                                             * Prepare demo script + slides → Capstone_Demo_Slides.png
+
+Reality Check: Treat as “final exam.” Expect 4–6 debugging hours before demo runs clean.
+________________
+
+
+Module 3 — Portfolio Version 2 Build-Out
+Estimated Time: 10 – 12 hrs
+Objective: Publish Phase 1–4 projects as a public GitHub Pages portfolio.
+Focus
+	Key Tasks
+	Deliverables
+	References
+	Hosting
+	Enable GitHub Pages in Settings
+	GitHub_Pages_Setup.png
+	pages.github.com
+	Design
+	Create layout via Canva or HTML template
+	Portfolio_Layout.png
+	canva.com
+	Content
+	Write About + Certs section (Security+, CySA+, AZ-104)
+	Portfolio_About_Certs.png
+	—
+	Projects
+	Add SIEM, IR, Cloud, Automation links + contact form
+	Portfolio_Final_Touch.png
+	—
+	Reality Check: GitHub Pages is free but DNS propagation can take 24 hrs.
+________________
+
+
+Module 4 — Domain + Branding Setup
+Estimated Time: 8 – 10 hrs
+Objective: Build a professional online identity linked to your portfolio.
+                                                                                                * Register domain (Namecheap or Google Domains) → Domain_Purchase.png
+
+                                                                                                * Add CNAME record → Domain_CNAME_Config.png
+
+                                                                                                * Design LinkedIn banner and profile photo → LinkedIn_Branding.png
+
+                                                                                                * Update Résumé v3 highlighting Security+, CySA+, Azure → Resume_v3_Preview.png
+
+                                                                                                * Upload portfolio link and résumé to LinkedIn → LinkedIn_Portfolio_Link.png
+
+Reality Check: Consistent branding across LinkedIn + GitHub increases responses ≈ 20 %.
+________________
+
+
+Module 5 — Interview Readiness & Clearance Prep
+Estimated Time: 12 – 15 hrs
+Objective: Prepare for federal interviews and background requirements.
+Focus
+	Key Tasks
+	Deliverables / Evidence
+	Links
+	Clearance
+	Print SF-86 draft (PDF fillable)
+	SF86_Packet_Preview.png
+	SF-86 Form
+	Mock Interviews
+	Run 2 sessions via Pramp / interviewing.io
+	MockInterview_Platform.png
+	pramp.com / interviewing.io
+	STAR Stories
+	Write 8–10 STAR stories & Q&A bank
+	STAR_QA_Bank.png
+	—
+	Encryption
+	Encrypt SF-86 + résumé ZIP via VeraCrypt
+	VeraCrypt_Encryption.png
+	veracrypt.fr
+	Storage
+	Save to /private repo /docs/clearance/
+	GitHub_Clearance_Repo.png
+	—
+	Reality Check: Keep clearance files offline + encrypted; never public.
+________________
+
+
+Module 6 — Applications & Networking
+Estimated Time: 8 – 10 hrs
+Objective: Apply professionally and expand industry network.
+                                                                                                   * Create job tracker (Company, Role, Applied, Interview, Offer) → JobTracker_Sheet.png
+
+                                                                                                   * Research 10–15 target companies → Target_Companies_List.png
+
+                                                                                                   * Send 3–5 LinkedIn connection requests to cyber analysts → LinkedIn_Connections.png
+
+                                                                                                   * Track mock-interview feedback and follow-ups → Interview_Feedback.png
+
+Reality Check: Apply weekly through Phase 5 to leverage momentum.
+________________
+
+
+Module 7 — Optional Mock SOC Simulation
+Estimated Time: 10 – 12 hrs
+Objective: Demonstrate Tier-1 to Tier-2 readiness through practical incident response.
+                                                                                                      * Complete SOC labs on BlueTeamLabs or TryHackMe → BTLQ_Simulation.png
+
+                                                                                                      * Write Mini SOC Report (soc_simulation.md) → SOC_Report_MD.png
+
+                                                                                                      * Export summary PDF (Mock_SOC_Report.pdf) → Mock_SOC_Report_PDF.png
+
+Reality Check: Employers pay ≈ 15–25 % more for documented SOC experience.
+________________
+
+
+Module 8 — Capstone Launch & Wrap-Up
+Estimated Time: 6 – 8 hrs
+Objective: Finalize public portfolio and prepare for career launch.
+                                                                                                         * Compile Final_Portfolio_v2.pdf → Final_Portfolio_PDF.png
+
+                                                                                                         * Update LinkedIn with clearance status → LinkedIn_Clearance_Status.png
+
+                                                                                                         * Publish completion post → LinkedIn_Post_Phase5.png
+
+                                                                                                         * Backup GitHub repositories → GitHub_Backup.png
+
+                                                                                                         * Draft Year 2 specialization plan → Year2_Plan_Note.png
+
+Reality Check: Quality over speed — this phase cements your professional brand.
+________________
+
+
+Phase 5 Deliverables
+                                                                                                            * GitHub Pages Portfolio + Custom Domain
+
+                                                                                                            * Capstone Project Lab + Documentation
+
+                                                                                                            * SF-86 Clearance Packet (Encrypted Archive)
+
+                                                                                                            * Résumé v3 + LinkedIn Premium Profile
+
+                                                                                                            * Job Tracker + Networking Plan
+
+                                                                                                            * Mock SOC Simulation Report (Optional)
+
+                                                                                                            * Final Portfolio v2 (PDF + Public Link)
+
+________________
+
+
+Phase 5 Summary
+Component
+	Approx Hours
+	Focus
+	Capstone Design
+	10
+	Project scope + risk plan
+	Build & Docs
+	18
+	Implement and record lab
+	Portfolio v2 Setup
+	12
+	Publish and polish site
+	Domain + Branding
+	10
+	Identity + LinkedIn consistency
+	Interview / Clearance Prep
+	15
+	STAR stories + SF-86
+	Job Apps + Networking
+	10
+	Tracker + outreach
+	Optional SOC Simulation
+	12
+	Incident reporting
+	Launch / Wrap-Up
+	8
+	Publish + backup
+	Total
+	≈ 90 – 110 hrs
+	—
+	________________
+
+
+⚠ Learning Gaps / Prerequisite Checks
+                                                                                                               * Must have Phase 4 automation and CySA+ completed.
+
+                                                                                                               * Should be comfortable with GitHub Pages, Markdown, and portfolio versioning.
+
+                                                                                                               * Resume must list verified certs (Security+, CySA+, Azure AZ-104).
+
+                                                                                                               * Allocate extra 5 hrs if mock interview or domain setup delayed.
+
+________________
+
+
+Year 2 — Advanced Cybersecurity Mastery (Expansion Track)
+Goal → Advance from core analyst or engineer to specialized professional in Blue Team, Red Team, Cloud Security, or Leadership & Governance.
+Budget → ≈ $1,000 – $2,000 (total = advanced certs + labs + annual tools)
+Time → ≈ 12 months flexible (3–4 month modules per track)
+________________
+
+
+Reality Check — Purpose & Structure
+                                                                                                                  * Year 2 is modular and self-directed — select 1–2 paths based on career goals.
+
+                                                                                                                  * All tracks assume Phase 5 completion + live portfolio.
+
+                                                                                                                  * Each track adds a distinct resume credential (CEH, GCIH, CASP+, OSCP, PNPT, SC-100, etc.).
+
+                                                                                                                  * Mix-and-match tracks for breadth; focus deeply on one for expert credibility.
+
+________________
+
+
+Track 1 — Blue Team & Forensics Path
+Objective → Develop advanced threat-hunting and incident-response skills using SIEM correlation and malware analysis.
+Duration → ≈ 4 months full-time or 6 months part-time.
+Estimated Time → ≈ 100–120 hours total (6–8 hrs weekly recommended)
+Focus
+	Key Tasks
+	Deliverables / Evidence
+	Resource URL
+	Enrollment
+	Join Blue Team Labs Online and track XP progress
+	BTLO_Dashboard.png
+	https://blueteamlabs.online
+	Challenges
+	Complete 5 BTLO scenarios (Windows + Network Logs)
+	BTLO_Challenge_Solved.png
+	—
+	Certification
+	Begin GIAC GCIH Prep Course
+	GCIH_CertPage.png
+	https://www.giac.org/certifications/certified-incident-handler-gcih/
+	Forensics
+	Analyze PCAP + memory dump using Wireshark & Volatility
+	Wireshark_Volatility.png
+	—
+	Documentation
+	Write forensics_report.md and commit to GitHub
+	GitHub_ForensicsReport.png
+	—
+	Reality Check → GCIH exam ≈ $949. If budget tight, use PNPT or BTLO Advanced Tracks as alternatives.
+________________
+
+
+Track 2 — Red Team & Offensive Testing Path
+Objective → Gain ethical-hacking and penetration-testing experience for defensive intelligence and threat simulation.
+Duration → ≈ 4 months core (extend if attempting OSCP)
+Estimated Time → ≈ 120–150 hours (8–10 hrs weekly)
+Focus
+	Key Tasks
+	Deliverables / Evidence
+	Resource URL
+	Platform
+	Create Hack The Box account & track progress
+	HTB_Profile.png
+	https://www.hackthebox.com
+	Certification
+	Enroll in PNPT Prep via TCM Security
+	PNPT_Course.png
+	https://www.tcm-sec.com/pnpt/
+	Labs
+	Complete HTB “Starting Point” machines
+	HTB_StartingPoint.png
+	—
+	Tool Mastery
+	Practice Metasploit & Burp Suite interactions
+	Metasploit_Burp.png
+	—
+	Documentation
+	Write redteam_notes.md with step-by-step exploits
+	GitHub_RedTeamNotes.png
+	—
+	Reality Check → OSCP exam ≈ $1,599. Prioritize PNPT first for practical ROI and budget flexibility.
+________________
+
+
+Track 3 — Cloud Security & Architecture Path
+Objective → Advance cloud security competence to architect multi-cloud environments with Zero-Trust principles.
+Duration → ≈ 4 months (core) or extend 6 months for SC-100 certification
+Estimated Time → ≈ 100 hours (6–8 hrs weekly)
+Focus
+	Key Tasks
+	Deliverables / Evidence
+	Resource URL
+	Certification
+	Review Microsoft SC-100 Cybersecurity Architect overview
+	SC100_Page.png
+	https://learn.microsoft.com/credentials/certifications/sc-100/
+	Framework
+	Study Microsoft Zero Trust model documentation
+	ZeroTrust_Framework.png
+	https://learn.microsoft.com/security/zero-trust/
+	Architecture
+	Build multi-tier diagram using draw.io
+	Cloud_Architecture_Diagram.png
+	https://app.diagrams.net
+	Governance
+	Implement Azure Blueprints + AWS Config Rules
+	Azure_Blueprints.png · AWS_ConfigRules.png
+	—
+	Playbook
+	Write cloud_playbook.md and push to GitHub
+	GitHub_CloudPlaybook.png
+	—
+	Reality Check → SC-100 or CCSP each require ≈ 80 study hrs and hands-on lab time.
+Complete one annually for career momentum.
+________________
+
+
+Track 4 — Leadership & Compliance Path
+Objective → Transition toward management, policy, and governance roles (NIST, CMMC, ISO 27001).
+Duration → ≈ 4 months (extend for CASP+ or CISM)
+Estimated Time → ≈ 90–110 hours (6–8 hrs weekly)
+Focus
+	Key Tasks
+	Deliverables / Evidence
+	Resource URL
+	Certification
+	Review CompTIA CASP+ overview
+	CASP_Overview.png
+	https://www.comptia.org/certifications/casp
+	Frameworks
+	Study NIST RMF and CMMC 2.0 Level 2 docs
+	NIST_RMF_Page.png · CMMC_Doc.png
+	NIST SP 800-37 rev 2 / DoD CMMC
+	Policy Creation
+	Write access_control_policy.docx
+	Policy_Template.png
+	—
+	Audit Mapping
+	Map NIST controls to Phase 1–5 labs
+	NIST_Control_Mapping.png
+	—
+	Professional Growth
+	Join ISACA and attend CISM webinar
+	CISM_Webinar.png
+	https://www.isaca.org/resources/isaca-events
+	Reality Check → Compliance roles favor CASP+ or CISM holders (≈ $499 – $749).
+Ideal for future SOC managers or GRC leads.
+________________
+
+
+📊 Year 2 Summary by Track
+Track
+	Focus
+	Hours
+	Cost (Est)
+	Outcome
+	Blue Team
+	Threat Hunting + Forensics
+	100–120 hrs
+	≈ $950
+	GCIH / PNPT / BTLO Portfolio
+	Red Team
+	Ethical Hacking + Exploits
+	120–150 hrs
+	≈ $1,000–1,600
+	PNPT / OSCP Lab Repo
+	Cloud Security
+	Azure + AWS Architectures
+	100 hrs
+	≈ $800–1,000
+	SC-100 / CCSP Playbook
+	Leadership
+	Governance + Compliance
+	90–110 hrs
+	≈ $500–750
+	CASP+ / CISM + Policy Docs
+	________________
+
+
+⚙ Recommended Workflow
+                                                                                                                     1. Pick one primary track (e.g., Blue Team).
+
+                                                                                                                     2. Add one secondary support track (e.g., Cloud Security).
+
+                                                                                                                     3. Plan 90 minutes/day study + 1 weekend lab block.
+
+                                                                                                                     4. Commit each module’s deliverables to GitHub under /year2/.
+
+________________
+
+
+✔ Year 2 Deliverables
+                                                                                                                        * ≥ 1 Advanced Certification (GCIH / PNPT / SC-100 / CASP+ etc.)
+
+                                                                                                                        * 1 Major Project Repo (Forensics Report / Exploit Notes / Cloud Playbook)
+
+                                                                                                                        * LinkedIn Update showing specialization track + cert badge
+
+                                                                                                                        * Portfolio Phase 3 Expansion (Advanced Projects Section)
+
+                                                                                                                        * Updated Résumé with “Cybersecurity Specialization Track” line
+
+________________
+
+
+⚠ Learning Gaps / Prerequisite Checks
+                                                                                                                           * Must have completed Phase 5 portfolio and automation foundation.
+
+                                                                                                                           * Should understand SIEM, AD, and basic scripting.
+
+                                                                                                                           * For Red Team track, ensure Kali Linux & network lab hardware ready (≥ 16 GB RAM).
+
+                                                                                                                           * Allocate 10 extra hrs per track for troubleshooting or exam retakes.
+
+________________
+
+
+📘 Field Note
+Year 2 is about identity and depth — choosing a lane and mastering it.
+Document every milestone with the same rigor as Phases 1–5.
+Consistency in proof and portfolio maintenance is what turns a graduate into a professional.
+________________
+
+
+Salary Expectation Layer
+Usage → Add these to your Salary Targets tab and show current phase vs. target comp.
+TX Market Note → Texas typically pays ~85–90% of national averages.
+Clearance Multipliers → Secret +15–25%, TS/SCI +35%. Cloud+Security stack +10–15%.
+Phase Targets
+                                                                                                                              * Phase 1 — Security+ / Lab Setup
+
+                                                                                                                                 * Non-Cleared: $55K–$68K
+
+                                                                                                                                 * DoD 8570 Tier I (with Sec+): $60K–$72K
+
+                                                                                                                                 * Titles: SOC Intern, IT Support Specialist, Jr. Security Analyst
+
+                                                                                                                                    * Phase 2 — SIEM + Incident Response
+
+                                                                                                                                       * Non-Cleared: $70K–$85K
+
+                                                                                                                                       * Cleared: $80K–$95K
+
+                                                                                                                                       * Titles: SOC Analyst I/II, IR Technician, Detection Engineer (Jr.)
+
+                                                                                                                                          * Phase 3 — Cloud Foundation (AZ-900 / AZ-104)
+
+                                                                                                                                             * Cloud Admin/Support: $80K–$100K
+
+                                                                                                                                             * Azure Associate + Clearance: $90K–$110K
+
+                                                                                                                                             * Titles: Cloud Admin, Systems Engineer, Hybrid IT
+
+                                                                                                                                                * Phase 4 — CySA+ / DevSecOps Automation
+
+                                                                                                                                                   * Cyber Eng / Threat Analyst: $95K–$115K
+
+                                                                                                                                                   * Cleared DevSecOps or CySA+: $105K–$125K
+
+                                                                                                                                                   * Titles: Security Engineer, SOC Tier II, Automation Analyst
+
+                                                                                                                                                      * Phase 5 — Portfolio + Clearance (Tier II–III)
+
+                                                                                                                                                         * Cleared SOC II/III / IR Engineer: $110K–$130K
+
+                                                                                                                                                         * Public Trust/Secret: $120K–$145K
+
+                                                                                                                                                         * Titles: Cyber Defense Analyst, IR Engineer, DoD Contractor
+
+Year 2 — Specialization & Leadership
+Track
+	Target Roles
+	Salary Range
+	Clearance Advantage
+	Blue Team / GCIH
+	Sr. SOC Engineer, DFIR
+	$120K–$145K
+	+$15K–$20K
+	Red Team / PNPT / OSCP
+	Pen Tester, Adversary Emulation
+	$125K–$150K
+	+$10K
+	Cloud / SC-100
+	Cloud Security Architect, SecOps Lead
+	$130K–$155K
+	+$20K
+	Leadership / CASP+ / CISM
+	Compliance Lead, Cyber Manager
+	$135K–$160K
+	+$25K–$30K
+	Spreadsheet mapping hints
+                                                                                                                                                            * Profile Update Trigger: “Add Sec+ badge”, “Add AZ-104”, “Add CySA+”, “Add Clearance note”.
+
+                                                                                                                                                            * Networking Action: “Connect w/ 3 SOC analysts”, “Join ISSA/ISACA”, “Attend local BSides”.
+
+________________
+
+
+Appendix A – Recommended Learning & Reference Resources
+Usage → Populate Resource URL column; pair each with a Screenshot Filename and Deliverable/Output in your tracker.
+Core Certifications & Courses
+                                                                                                                                                               * CompTIA Learning Hub — https://www.comptia.org/training
+ Screenshot: CompTIA_Hub_Progress.png
+
+                                                                                                                                                               * Professor Messer — https://www.professormesser.com/
+ Screenshot: ProfessorMesser_CourseList.png
+
+                                                                                                                                                               * Microsoft Learn — https://learn.microsoft.com/training/
+ Screenshot: MSLearn_Progress.png
+
+                                                                                                                                                               * TryHackMe — https://tryhackme.com
+ Screenshot: THM_Badges.png
+
+                                                                                                                                                               * OverTheWire — https://overthewire.org/wargames/
+ Screenshot: OTW_Completion.png
+
+                                                                                                                                                               * Blue Team Labs Online — https://blueteamlabs.online
+ Screenshot: BTLO_Badges.png
+
+                                                                                                                                                               * Hack The Box — https://www.hackthebox.com
+ Screenshot: HTB_Rank.png
+
+                                                                                                                                                               * Pluralsight — https://www.pluralsight.com/
+ Screenshot: Pluralsight_Dashboard.png
+
+Exam Practice & Labs
+                                                                                                                                                                  * Boson ExSim — https://www.boson.com/
+
+                                                                                                                                                                  * ExamCompass — https://www.examcompass.com/
+
+                                                                                                                                                                  * CyberVista — https://www.cybervista.net/
+
+                                                                                                                                                                  * MeasureUp — https://www.measureup.com/
+ Screenshot (≥85%): PracticeExam_Results.png
+
+Toolkits & Utilities
+                                                                                                                                                                     * Wireshark — https://www.wireshark.org/
+
+                                                                                                                                                                     * Nmap — https://nmap.org/download.html
+
+                                                                                                                                                                     * VeraCrypt — https://www.veracrypt.fr/en/Home.html
+
+                                                                                                                                                                     * Python — https://www.python.org/downloads/
+
+                                                                                                                                                                     * VS Code — https://code.visualstudio.com/
+
+                                                                                                                                                                     * Git — https://git-scm.com/downloads
+
+                                                                                                                                                                     * Docker — https://www.docker.com/
+
+                                                                                                                                                                     * Terraform — https://developer.hashicorp.com/terraform
+ Screenshot (versions): Toolkit_Installations.png
+
+Reading & Guides
+                                                                                                                                                                        * The Cybersecurity Career Master Plan (Mansoor, Huq) — ISBN 978-1801073561
+
+                                                                                                                                                                        * Blue Team Handbook v3 (Don Murdoch) — ISBN 978-1793464187
+
+                                                                                                                                                                        * Network Security Bible (Eric Cole) — ISBN 978-0470502496
+ Screenshot: Reading_Log.png
+
+________________
+
+
+Appendix B – Essential Templates & Portfolio Artifacts
+Usage → Link these as Deliverable / Output; commit to GitHub. Add Folder Location like /docs/templates/, /siem/, /automation/.
+Template Set 1 — Documentation
+                                                                                                                                                                           * Runbook_Template.docx — AD & SIEM procedure notes
+Screenshot: Runbook_Template_Open.png
+
+                                                                                                                                                                           * IR_Playbook_Template.docx — Detection → Recovery structure
+Screenshot: IR_Playbook_Template_Open.png
+
+                                                                                                                                                                           * RiskRegister.xlsx — Risk ID | Category | Likelihood | Impact | Mitigation
+Screenshot: RiskRegister_Sheet.png
+
+                                                                                                                                                                           * Policy_Template.docx — Access Control / Password Standard
+Screenshot: Policy_Template_Preview.png
+
+                                                                                                                                                                           * Resume_Template_v3.docx — STAR bullets + Skills Matrix
+Screenshot: Resume_Template_Edit.png
+
+Template Set 2 — Lab & Analysis
+                                                                                                                                                                              * Network_Mapping.xlsx — CIDR | Host | Function | Owner
+Screenshot: Network_Mapping_Spreadsheet.png
+
+                                                                                                                                                                              * SIEM_AlertLog.csv — Rule | Time | Severity | Source IP | User
+
+                                                                                                                                                                              * ThreatAnalysis_Report.md — Screens + Evidence Summary
+
+                                                                                                                                                                              * Automation_Tracker.xlsx — Script | Function | Runtime | Result
+Screenshot: Automation_Tracker.png
+
+Template Set 3 — Portfolio Presentation
+                                                                                                                                                                                 * Portfolio_Index.md — Table of contents for all projects
+
+                                                                                                                                                                                 * README_Template.md — Project summary + skills + NIST mapping
+
+                                                                                                                                                                                 * GRC_Mapping.xlsx — NIST Control | Project Ref | Evidence
+Screenshot: GRC_Mapping.png
+
+Reality Check — Templates Matter
+ Well-structured artifacts = credibility. Keep local + GitHub backups.
+________________
+
+
+Appendix C – Continuing Professional Development
+Usage → Create a CPD tab: Activity | Provider | Date | CEUs/CPEs | Cost | Proof Link.
+Education & Degrees
+                                                                                                                                                                                    * Continue B.S. Cybersecurity/IT (UT Tyler, Texas A&M–Commerce).
+Focus: Digital Forensics, Cloud Security, Cyber Law.
+Screenshot: University_Portal.png
+
+Cert Maintenance & Renewals
+                                                                                                                                                                                       * CompTIA CEU: https://www.comptia.org/continuing-education
+
+                                                                                                                                                                                       * ISC² CPE: https://www.isc2.org/Member-Resources/CPE
+
+                                                                                                                                                                                       * Microsoft Renewals: https://learn.microsoft.com/credentials/renew-your-certification
+ Screenshot: CEU_Tracker.png
+
+Professional Associations & Events
+                                                                                                                                                                                          * ISSA: https://www.issa.org/
+
+                                                                                                                                                                                          * ISACA: https://www.isaca.org/
+
+                                                                                                                                                                                          * InfraGard: https://www.infragard.org/
+
+                                                                                                                                                                                          * DefCon: https://defcon.org/
+
+                                                                                                                                                                                          * BSides: https://bsides.org/
+ Screenshot: Event_Badge.png
+
+Publishing & Networking
+                                                                                                                                                                                             * Monthly LinkedIn posts summarizing projects
+Screenshot: LinkedIn_Post.png
+
+                                                                                                                                                                                             * Publish articles (Medium/Substack)
+Screenshot: Medium_Article.png
+
+                                                                                                                                                                                             * Quarterly GitHub README update
+Screenshot: GitHub_QuarterlyUpdate.png
+
+Long-Term Cert Goals (3–5 Years)
+Tier
+	Certification
+	Focus
+	Est. Cost
+	Timeline
+	Professional
+	CASP+ / CISSP
+	Architecture & Policy
+	$500–$800
+	Year 3
+	Specialist
+	AWS SAA / Azure Expert
+	Cloud Design & Scale
+	$150–$165
+	Year 3
+	Expert
+	CISM / CISA
+	Governance & Audit
+	$749–$999
+	Year 4
+	Elite
+	OSCP / GSE
+	Advanced Red/Blue
+	$1,599–$2,499
+	Year 4–5
+	Screenshot: Career_Roadmap_Update.png
+________________
+
+
+Spreadsheet Column Aids (for these sections)
+                                                                                                                                                                                                * Resource URL: paste links above.
+
+                                                                                                                                                                                                * Screenshot Filename: use the exact names listed (e.g., AZ900_Objectives.png).
+
+                                                                                                                                                                                                * Deliverable / Output: “Portfolio link added”, “Template committed”, “Practice ≥85%”.
+
+                                                                                                                                                                                                * GitHub Commit: repo path, e.g., /docs/templates/Policy_Template.docx.
+
+                                                                                                                                                                                                * Target Score / Exam: “Boson ≥85%”, “AZ-104 scheduled”.
+
+                                                                                                                                                                                                * Cost (Est/Actual): fill per cert/tool; maintain running totals in Budget tab.
+
+                                                                                                                                                                                                * Profile Update Trigger: “Add SC-100 plan to LinkedIn”, “Post CySA+ pass”.
+
+                                                                                                                                                                                                * Networking Action: “Join ISACA”, “Attend BSides DFW”, “3 new SOC connections”.
+
+If you want, I can also drop this into a Markdown bundle (/resources/ + /templates/) in the same repo structure you’ve been using so you can zip and import in one go.
