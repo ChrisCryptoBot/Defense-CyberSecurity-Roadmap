@@ -1,0 +1,2 @@
+- Phase 2: Mini-SOC
+- Phase 3: Azure Basics

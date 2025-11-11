@@ -1,0 +1,196 @@
+C:\CYBERSEC\
+│
+
+├── README.md
+├── roadmap-index.md
+├── LICENSE.txt
+├── File_Structure.md       
+│
+├── .git\
+│   └── .keep
+│
+├── career-portfolio\
+│   ├── README.md
+│   ├── resume\
+│   │   ├── Resume_v1_SecPlus.docx
+│   │   ├── Resume_v2_CySA.docx
+│   │   ├── Resume_v3_Azure.docx
+│   │   └── Resume_Master_ATS.docx
+│   ├── cover-letters\
+│   │   ├── Template_DefenseContractor.docx
+│   │   ├── Template_SOC_Analyst.docx
+│   │   └── L3Harris_Cover_Letter.docx
+│   ├── linkedin\
+│   │   ├── LinkedIn_Profile_Text.md
+│   │   ├── LinkedIn_Banner.png
+│   │   ├── LinkedIn_Headline_Versions.txt
+│   │   └── Featured_Projects_Links.md
+│   ├── certifications\
+│   │   ├── SecurityPlus_Certificate.pdf
+│   │   ├── CySA_Certificate.pdf
+│   │   ├── AZ-104_Certificate.pdf
+│   │   └── Transcript_ETAMU.pdf
+│   ├── clearance\
+│   │   ├── SF86_Draft_ENCRYPTED.zip
+│   │   ├── References_Contact_Info.xlsx
+│   │   └── Clearance_Checklist.md
+│   └── applications\
+│       ├── Job_Tracker.xlsx
+│       ├── L3Harris_Application_Materials\
+│       └── Interview_Prep_Notes.md
+│
+├── tools-setup\
+│   ├── README.md
+│   ├── windows-setup.md
+│   ├── linux-setup.md
+│   ├── security-tools.md
+│   ├── cloud-tools.md
+│   ├── troubleshooting.md
+│   └── screenshots\
+│       ├── VirtualBox_Network_Settings.png
+│       ├── WSL_Ubuntu_Installed.png
+│       └── Python_Version_Check.png
+│
+├── resources\
+│   ├── roadmap-index.md
+│   ├── templates\
+│   │   ├── Resume_Template_v3.docx
+│   │   ├── Runbook_Template.docx
+│   │   ├── IR_Playbook_Template.docx
+│   │   ├── Policy_Template.docx
+│   │   ├── SOP_Template.docx
+│   │   ├── RiskRegister.xlsx
+│   │   └── Report_Template.docx
+│   ├── reference-guides\
+│   │   ├── Wireshark_QuickStart.pdf
+│   │   ├── Nmap_CheatSheet.pdf
+│   │   ├── SecurityPlus_Objectives.pdf
+│   │   ├── Linux_Command_Guide.pdf
+│   │   ├── PowerShell_Reference.pdf
+│   │   ├── Azure_Learn_Path.pdf
+│   │   ├── CompTIA_Pathways.pdf
+│   │   └── Defense_Cybersecurity_Career_Roadmap.pdf
+│   └── cheatsheets\
+│       ├── CLI_Commands.md
+│       ├── Common_Ports.md
+│       ├── PowerShell_OneLiners.md
+│       ├── Git_Commands.md
+│       ├── Windows_Event_IDs.md
+│       ├── NIST_Controls_Quick_Ref.md
+│       ├── Azure_CLI_Quick_Ref.md
+│       └── Wireshark_Filters.md
+│
+├── phase-0\
+│   ├── README.md
+│   ├── checklist.md
+│   ├── lab-notes.md
+│   ├── Phase0_Tracker.csv
+│   └── modules\
+│       ├── M1_System-Setup-Environment\
+│       │   └── artifacts\
+│       │       ├── Screenshot1.png
+│       │       ├── Screenshot2.png
+│       │       ├── Notes.txt
+│       │       └── Report.docx
+│       ├── M2_Networking-Foundations\
+│       │   └── artifacts\ (same 4 placeholders)
+│       ├── M3_Command-Line-Mastery\
+│       │   └── artifacts\
+│       ├── M4_GitHub-Documentation\
+│       │   └── artifacts\
+│       └── M5_Networking-Tools-Portfolio\
+│           └── artifacts\
+│
+├── phase-1\
+│   ├── README.md
+│   ├── checklist.md
+│   ├── lab-notes.md
+│   ├── Phase1_Tracker.csv
+│   └── modules\
+│       ├── M1_Security-Fundamentals\
+│       │   └── artifacts\ (4 placeholders)
+│       ├── M2_Windows-Server-Setup\
+│       │   └── artifacts\
+│       ├── M3_Active-Directory-Basics\
+│       │   └── artifacts\
+│       ├── M4_PowerShell-Automation\
+│       │   └── artifacts\
+│       ├── M5_Windows-Defender-Lab\
+│       │   └── artifacts\
+│       ├── M6_Event-Logs-And-Audit\
+│       │   └── artifacts\
+│       ├── M7_User-Permissions\
+│       │   └── artifacts\
+│       ├── M8_Windows-Baselines\
+│       │   └── artifacts\
+│       └── M9_Documentation-and-Reports\
+│           └── artifacts\
+│
+├── phase-2\
+│   ├── README.md
+│   ├── checklist.md
+│   ├── lab-notes.md
+│   ├── Phase2_Tracker.csv
+│   └── modules\
+│       ├── M1_Network-Security-Concepts\
+│       ├── M2_Packet-Analysis\
+│       ├── M3_Firewall-Configuration\
+│       ├── M4_IDS-and-IPS\
+│       ├── M5_Wireshark-Advanced\
+│       ├── M6_Network-Forensics\
+│       └── M7_Network-Assessment\
+│           └── artifacts\
+│
+├── phase-3\
+│   ├── README.md
+│   ├── checklist.md
+│   ├── lab-notes.md
+│   ├── Phase3_Tracker.csv
+│   └── modules\
+│       ├── M1_Linux-Intro\
+│       ├── M2_File-Permissions\
+│       ├── M3_User-Management\
+│       ├── M4_Bash-Scripting\
+│       ├── M5_System-Hardening\
+│       ├── M6_Log-Analysis\
+│       ├── M7_Linux-Network-Tools\
+│       └── M8_Linux-Documentation\
+│           └── artifacts\
+│
+├── phase-4\
+│   ├── README.md
+│   ├── checklist.md
+│   ├── lab-notes.md
+│   ├── Phase4_Tracker.csv
+│   └── modules\
+│       ├── M1_Kali-Setup\
+│       ├── M2_Reconnaissance\
+│       ├── M3_Vulnerability-Scanning\
+│       ├── M4_Exploitation\
+│       ├── M5_Privilege-Escalation\
+│       ├── M6_Post-Exploitation\
+│       └── M7_Report-Writing\
+│           └── artifacts\
+│
+├── phase-5\
+│   ├── README.md
+│   ├── checklist.md
+│   ├── lab-notes.md
+│   ├── Phase5_Tracker.csv
+│   └── modules\
+│       ├── M1_SIEM-Intro\
+│       ├── M2_Log-Ingestion\
+│       ├── M3_Incident-Detection\
+│       ├── M4_Response-Playbooks\
+│       ├── M5_Threat-Hunting\
+│       ├── M6_SIEM-Dashboards\
+│       ├── M7_Incident-Report\
+│       └── M8_Capstone-Project\
+│           └── artifacts\
+│
+└── year-2-expansion\
+    ├── README.md
+    ├── Track1_Cloud-Security\
+    ├── Track2_Threat-Intel\
+    ├── Track3_Python-Automation\
+    └── Track4_GRC-Compliance\

@@ -1,0 +1,7 @@
+# Common Ports
+22 SSH
+53 DNS
+80 HTTP
+443 HTTPS
+445 SMB
+3389 RDP
